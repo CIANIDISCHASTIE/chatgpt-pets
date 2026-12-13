@@ -1,9 +1,9 @@
-# Итачи Учиха
+# Itachi Uchiha
 
-Анимированный питомец из категории «Аниме»: плащ Акацуки, красный шаринган, девять анимаций. Неофициальный фан-арт по «Наруто».
+An animated Naruto fan pet with a red Sharingan and an Akatsuki cloak.
 
-[Страница питомца и установка](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/)
+[Installation page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/) · [Download the desktop ZIP](itachi-codex-pet.zip)
 
-- `pet.json` и `spritesheet.webp` — комплект для десктопного Codex.
-- `spritesheet-v2.png` — версия с 16 направлениями взгляда для совместимых клиентов.
-- `preview.gif` — анимация.
+- `pet.json` and `spritesheet.webp`: the desktop Codex package.
+- `spritesheet-v2.png`: the extended sheet with 16 gaze directions, for compatible clients.
+- `preview.gif`: a preview of the nine animation states.
