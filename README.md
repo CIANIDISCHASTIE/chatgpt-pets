@@ -8,6 +8,27 @@ A catalog of unofficial, animated anime pets for ChatGPT and Codex.
 
 Every pet now has a character-specific motion. Highlights include Naruto’s Rasengan, Itachi’s Sharingan, Gojo’s Hollow Purple and Unlimited Void, and Zoro’s Three-Sword Style. The effects are drawn without a surrounding aura.
 
+## Anime Icons collection
+
+[Browse the 14 released pets](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/collections/anime-icons/) from 11 additional anime series. Each has a character-specific animation without a surrounding aura.
+
+| Series | Pet | Signature | Desktop ZIP |
+| --- | --- | --- | --- |
+| Dragon Ball Z | [Son Goku](pets/anime/dragon-ball-z/son-goku/) | Kamehameha Stance | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/son-goku/download.zip) |
+| Dragon Ball Z | [Vegeta](pets/anime/dragon-ball-z/vegeta/) | Big Bang Attack Stance | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/vegeta/download.zip) |
+| Sailor Moon | [Sailor Moon](pets/anime/sailor-moon/sailor-moon/) | Moon Prism Power Pose | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/sailor-moon/download.zip) |
+| Neon Genesis Evangelion | [Shinji Ikari](pets/anime/neon-genesis-evangelion/shinji-ikari/) | Entry Plug Controls | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/shinji-ikari/download.zip) |
+| Bleach | [Ichigo Kurosaki](pets/anime/bleach/ichigo-kurosaki/) | Zangetsu Guard | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/ichigo-kurosaki/download.zip) |
+| Bleach | [Rukia Kuchiki](pets/anime/bleach/rukia-kuchiki/) | Sode no Shirayuki | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/rukia-kuchiki/download.zip) |
+| Fullmetal Alchemist: Brotherhood | [Edward Elric](pets/anime/fullmetal-alchemist-brotherhood/edward-elric/) | Transmutation Clap | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/edward-elric/download.zip) |
+| Death Note | [Light Yagami](pets/anime/death-note/light-yagami/) | Notebook Writing | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/light-yagami/download.zip) |
+| Death Note | [L](pets/anime/death-note/l-lawliet/) | Detective Crouch | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/l-lawliet/download.zip) |
+| Cowboy Bebop | [Spike Spiegel](pets/anime/cowboy-bebop/spike-spiegel/) | Jeet Kune Do Guard | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/spike-spiegel/download.zip) |
+| One-Punch Man | [Saitama](pets/anime/one-punch-man/saitama/) | Serious Punch | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/saitama/download.zip) |
+| Mob Psycho 100 | [Shigeo Kageyama](pets/anime/mob-psycho-100/shigeo-kageyama/) | Psychic Focus | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/shigeo-kageyama/download.zip) |
+| Chainsaw Man | [Denji](pets/anime/chainsaw-man/denji/) | Starter Cord Pull | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/denji/download.zip) |
+| Frieren: Beyond Journey's End | [Frieren](pets/anime/frieren-beyond-journeys-end/frieren/) | Staff Focus | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/frieren/download.zip) |
+
 ## Anime
 
 ### Naruto
