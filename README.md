@@ -45,9 +45,18 @@ Every pet now has a character-specific motion. Highlights include Naruto’s Ras
 
 ### Jujutsu Kaisen
 
+[Browse the Jujutsu Kaisen collection](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/?series=jujutsu-kaisen)
+
+
 | Pet | Install and preview | Download |
 | --- | --- | --- |
 | [Satoru Gojo](pets/anime/jujutsu-kaisen/gojo/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/gojo/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/gojo/download.zip?v=3) |
+| [Yuji Itadori](pets/anime/jujutsu-kaisen/yuji-itadori/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/yuji-itadori/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/yuji-itadori/download.zip) |
+| [Megumi Fushiguro](pets/anime/jujutsu-kaisen/megumi-fushiguro/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/megumi-fushiguro/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/megumi-fushiguro/download.zip) |
+| [Nobara Kugisaki](pets/anime/jujutsu-kaisen/nobara-kugisaki/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/nobara-kugisaki/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/nobara-kugisaki/download.zip) |
+| [Ryomen Sukuna](pets/anime/jujutsu-kaisen/ryomen-sukuna/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/ryomen-sukuna/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/ryomen-sukuna/download.zip) |
+| [Kento Nanami](pets/anime/jujutsu-kaisen/kento-nanami/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/kento-nanami/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/kento-nanami/download.zip) |
+| [Yuta Okkotsu](pets/anime/jujutsu-kaisen/yuta-okkotsu/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/yuta-okkotsu/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/yuta-okkotsu/download.zip) |
 
 ### Demon Slayer
 
