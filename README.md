@@ -1,4 +1,4 @@
-# ChatGPT Pets
+# ChatGPT Pets: Animated Anime Skins for ChatGPT & Codex
 
 A catalog of unofficial, animated anime pets for ChatGPT and Codex.
 
