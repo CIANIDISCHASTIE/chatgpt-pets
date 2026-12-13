@@ -1,23 +1,21 @@
-# Питомцы чат ГПТ
+# ChatGPT Pets
 
-Анимированные питомцы и скины для питомцев ChatGPT и Codex: спрайты, превью и файлы для установки.
+A catalog of custom animated pets and pet skins for ChatGPT and Codex. Each entry includes a preview, sprite sheets, and installation files.
 
-Custom animated pets and pet skins for ChatGPT and Codex. Browse the catalog to download sprite sheets and installable pet packs.
+## Anime
 
-## Аниме
+### Naruto
 
-### Наруто
-
-| Питомец | Скачать | Установка |
+| Pet | Download | Installation |
 | --- | --- | --- |
-| [Итачи Учиха / Itachi Uchiha](pets/anime/naruto/itachi-uchiha/) | [ZIP для настольного Codex](pets/anime/naruto/itachi-uchiha/itachi-codex-pet.zip) | [Страница питомца](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/) |
+| [Itachi Uchiha](pets/anime/naruto/itachi-uchiha/) | [Codex desktop ZIP](pets/anime/naruto/itachi-uchiha/itachi-codex-pet.zip) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/) |
 
-![Анимация Итачи Учихи — Itachi Uchiha Codex pet preview](pets/anime/naruto/itachi-uchiha/preview.gif)
+![Itachi Uchiha Codex pet preview](pets/anime/naruto/itachi-uchiha/preview.gif)
 
-## Как устроен каталог
+## Catalog structure
 
-`pets/<категория>/<серия>/<питомец>/`
+`pets/<category>/<series>/<pet>/`
 
-Для каждого питомца в своей папке: инструкция, `pet.json`, совместимый файл спрайтов, превью и архив для установки. Если у питомца есть лист формата v2, он лежит отдельно.
+Each pet has its own folder with instructions, a manifest, a compatible sprite sheet, and a preview. An extended v2 sprite sheet is included when available.
 
-Итачи Учиха — неофициальный фан-проект по «Наруто».
+Itachi Uchiha is an unofficial Naruto fan project.
