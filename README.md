@@ -1,21 +1,53 @@
 # ChatGPT Pets
 
-A catalog of custom animated pets and pet skins for ChatGPT and Codex. Each entry includes a preview, sprite sheets, and installation files.
+A catalog of unofficial, animated anime pets for ChatGPT and Codex.
+
+**[Browse the pet gallery](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/)** to search by character, filter by anime, play a preview, and open the desktop installer. Each pet page offers a ZIP for manual setup. Mobile instructions are available on pages with a compatible v2 sprite sheet.
 
 ## Anime
 
 ### Naruto
 
-| Pet | Download | Installation |
+| Pet | Install and preview | Download |
 | --- | --- | --- |
-| [Itachi Uchiha](pets/anime/naruto/itachi-uchiha/) | [Codex desktop ZIP](pets/anime/naruto/itachi-uchiha/itachi-codex-pet.zip) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/) |
+| [Itachi Uchiha](pets/anime/naruto/itachi-uchiha/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/itachi-uchiha/) | [ZIP](pets/anime/naruto/itachi-uchiha/itachi-codex-pet.zip) |
+| [Naruto Uzumaki](pets/anime/naruto/naruto-uzumaki/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/naruto-uzumaki/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/naruto-uzumaki/download.zip) |
+| [Sasuke Uchiha](pets/anime/naruto/sasuke-uchiha/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/sasuke-uchiha/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/sasuke-uchiha/download.zip) |
 
-![Itachi Uchiha Codex pet preview](pets/anime/naruto/itachi-uchiha/preview.gif)
+### One Piece
+
+| Pet | Install and preview | Download |
+| --- | --- | --- |
+| [Monkey D. Luffy](pets/anime/one-piece/luffy/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/luffy/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/luffy/download.zip) |
+
+### Vinland Saga
+
+| Pet | Install and preview | Download |
+| --- | --- | --- |
+| [Thorfinn](pets/anime/vinland-saga/thorfinn/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/thorfinn/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/thorfinn/download.zip) |
+| [Askeladd](pets/anime/vinland-saga/askeladd/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/askeladd/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/askeladd/download.zip) |
+
+### DARLING in the FRANXX
+
+| Pet | Install and preview | Download |
+| --- | --- | --- |
+| [Zero Two](pets/anime/darling-in-the-franxx/zero-two/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/zero-two/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/zero-two/download.zip) |
+
+### Jujutsu Kaisen
+
+| Pet | Install and preview | Download |
+| --- | --- | --- |
+| [Satoru Gojo](pets/anime/jujutsu-kaisen/gojo/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/gojo/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/gojo/download.zip) |
+
+### Attack on Titan
+
+| Pet | Install and preview | Download |
+| --- | --- | --- |
+| [Levi Ackerman](pets/anime/attack-on-titan/levi-ackerman/) | [Pet page](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/levi-ackerman/) | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/levi-ackerman/download.zip) |
+
 
 ## Catalog structure
 
 `pets/<category>/<series>/<pet>/`
 
-Each pet has its own folder with instructions, a manifest, a compatible sprite sheet, and a preview. An extended v2 sprite sheet is included when available.
-
-Itachi Uchiha is an unofficial Naruto fan project.
+This repository organizes the catalog. Each pet page links to the verified animation and installation package. Artwork is unofficial fan art and is not affiliated with the original series or OpenAI.
