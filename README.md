@@ -1,6 +1,8 @@
 # Питомцы чат ГПТ
 
-Каталог анимированных питомцев для ChatGPT и Codex.
+Анимированные питомцы и скины для питомцев ChatGPT и Codex: спрайты, превью и файлы для установки.
+
+Custom animated pets and pet skins for ChatGPT and Codex. Browse the catalog to download sprite sheets and installable pet packs.
 
 ## Аниме
 
@@ -8,9 +10,9 @@
 
 | Питомец | Скачать | Установка |
 | --- | --- | --- |
-| [Итачи Учиха](pets/anime/naruto/itachi-uchiha/) | [ZIP для настольного Codex](pets/anime/naruto/itachi-uchiha/itachi-codex-pet.zip) | [Страница питомца](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/) |
+| [Итачи Учиха / Itachi Uchiha](pets/anime/naruto/itachi-uchiha/) | [ZIP для настольного Codex](pets/anime/naruto/itachi-uchiha/itachi-codex-pet.zip) | [Страница питомца](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/) |
 
-![Анимация Итачи](pets/anime/naruto/itachi-uchiha/preview.gif)
+![Анимация Итачи Учихи — Itachi Uchiha Codex pet preview](pets/anime/naruto/itachi-uchiha/preview.gif)
 
 ## Как устроен каталог
 
