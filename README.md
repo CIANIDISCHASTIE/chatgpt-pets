@@ -10,7 +10,7 @@ Every pet now has a character-specific motion. Highlights include Naruto’s Ras
 
 ## Anime Icons collection
 
-[Browse the 14 released pets](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/collections/anime-icons/) from 11 additional anime series. Each has a character-specific animation without a surrounding aura.
+[Browse the 20 released pets](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/collections/anime-icons/) from 16 additional anime series. Each has a character-specific animation without a surrounding aura.
 
 | Series | Pet | Signature | Desktop ZIP |
 | --- | --- | --- | --- |
@@ -24,10 +24,16 @@ Every pet now has a character-specific motion. Highlights include Naruto’s Ras
 | Death Note | [Light Yagami](pets/anime/death-note/light-yagami/) | Notebook Writing | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/light-yagami/download.zip) |
 | Death Note | [L](pets/anime/death-note/l-lawliet/) | Detective Crouch | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/l-lawliet/download.zip) |
 | Cowboy Bebop | [Spike Spiegel](pets/anime/cowboy-bebop/spike-spiegel/) | Jeet Kune Do Guard | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/spike-spiegel/download.zip) |
+| Hunter x Hunter | [Gon Freecss](pets/anime/hunter-x-hunter/gon-freecss/) | Jajanken: Rock | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/gon-freecss/download.zip) |
+| Hunter x Hunter | [Killua Zoldyck](pets/anime/hunter-x-hunter/killua-zoldyck/) | Godspeed Stance | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/killua-zoldyck/download.zip) |
+| JoJo's Bizarre Adventure | [Jotaro Kujo](pets/anime/jojos-bizarre-adventure/jotaro-kujo/) | Cap Tip and Point | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/jotaro-kujo/download.zip) |
 | One-Punch Man | [Saitama](pets/anime/one-punch-man/saitama/) | Serious Punch | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/saitama/download.zip) |
 | Mob Psycho 100 | [Shigeo Kageyama](pets/anime/mob-psycho-100/shigeo-kageyama/) | Psychic Focus | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/shigeo-kageyama/download.zip) |
 | Chainsaw Man | [Denji](pets/anime/chainsaw-man/denji/) | Starter Cord Pull | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/denji/download.zip) |
+| Spy x Family | [Anya Forger](pets/anime/spy-x-family/anya-forger/) | Smug to Surprised | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/anya-forger/download.zip) |
 | Frieren: Beyond Journey's End | [Frieren](pets/anime/frieren-beyond-journeys-end/frieren/) | Staff Focus | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/frieren/download.zip) |
+| Samurai Champloo | [Mugen](pets/anime/samurai-champloo/mugen/) | Loose Sword Feint | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/mugen/download.zip) |
+| My Hero Academia | [Izuku Midoriya](pets/anime/my-hero-academia/izuku-midoriya/) | Delaware Smash Stance | [ZIP](https://itachi-sharingan-pet.risenbeach8.chatgpt.site/pets/izuku-midoriya/download.zip) |
 
 ## Anime
 
